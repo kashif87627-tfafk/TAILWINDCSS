@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tailwind Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- Header -->
+  <header class="bg-blue-500 text-white p-6 text-center">
+    <h1 class="text-3xl font-bold">PERSONAL BLOG</h1>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-3xl mx-auto bg-white mt-8 p-6 rounded-lg shadow-md">
+
+    <h2 class="text-2xl font-semibold mb-4">
+      Please Enter Your Details and Notes
+    </h2>
+
+    <!-- Like Section -->
+    <div class="flex items-center gap-4 mb-6">
+      <button
+        onclick="likePost()"
+        class="bg-pink-300 hover:bg-pink-400 px-4 py-2 rounded-lg font-semibold">
+        ❤️ Like
+      </button>
+      <span id="likeCount" class="font-bold">0 Likes</span>
+    </div>
+
+    <!-- Name Section -->
+    <section class="mb-4">
+      <h3 class="text-xl font-bold mb-2">Name</h3>
+      <input
+        id="userName"
+        type="text"
+        class="w-full border border-gray-300 rounded-lg p-2"
+        placeholder="Enter your name">
+    </section>
+
+
+
+    <!-- Notes Section -->
+    <section>
+      <h3 class="text-xl font-bold mb-2">Personal Notes</h3>
+
+      <textarea
+        id="noteText"
+        class="w-full border border-gray-300 rounded-lg p-2 mb-3"
+        rows="3"
+        placeholder="Write a quick note..."></textarea>
+
+      <button
+        onclick="addNote()"
+        class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg">
+        Save Note
+      </button>
+
+      <ul id="notesList" class="mt-4 space-y-2"></ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-700 mt-8 p-4">
+    © 2026 Personal-Blog
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

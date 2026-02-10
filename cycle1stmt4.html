@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Gaming Hub</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+  }
+
+  h1 {
+    text-align: center;
+    background: dodgerblue;
+    color: white;
+    padding: 20px;
+  }
+
+  /* ---------- SERVICES GRID ---------- */
+  .services {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .services div {
+    background: lightgreen;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 8px;
+  }
+
+  /* ---------- GAMES ---------- */
+  .games {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .game-list {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .game-list div {
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #000;
+    font-size: 18px;
+  }
+
+  /* Hide all by default */
+  .desktop, .tablet, .mobile {
+    display: none;
+  }
+
+  /* ---------- DESKTOP ---------- */
+  @media (min-width: 1001px) {
+    .desktop {
+      display: block;
+    }
+  }
+
+  /* ---------- TABLET ---------- */
+  @media (max-width: 1000px) and (min-width: 801px) {
+    .tablet {
+      display: block;
+    }
+    .services {
+      grid-template-columns: auto auto;
+      background-color: aquamarine;
+    }
+  }
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width: 800px) {
+    .mobile {
+      display: block;
+    }
+    .services {
+      grid-template-columns: auto;
+      background-color: lightcoral;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<h1>ROXX GAMING HUB</h1>
+
+<!-- SERVICES -->
+<div class="services">
+  <div>Item 1</div>
+  <div>Item 2</div>
+  <div>Item 3</div>
+  <div>Item 4</div>
+</div>
+
+<!-- GAMES -->
+<div class="games">
+
+  <!-- DESKTOP -->
+  <div class="desktop">
+    <h2>Desktop Games</h2>
+    <div class="game-list">
+      <div>GTA V</div>
+      <div>Valorant</div>
+      <div>Cyberpunk 2077</div>
+    </div>
+  </div>
+
+  <!-- TABLET -->
+  <div class="tablet">
+    <h2>Tablet Games</h2>
+    <div class="game-list">
+      <div>Asphalt 9</div>
+      <div>Minecraft</div>
+      <div>Clash Royale</div>
+    </div>
+  </div>
+
+  <!-- MOBILE -->
+  <div class="mobile">
+    <h2>Mobile Games</h2>
+    <div class="game-list">
+      <div>BGMI</div>
+      <div>Free Fire</div>
+      <div>Subway Surfers</div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
