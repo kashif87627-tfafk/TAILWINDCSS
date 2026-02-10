@@ -11,9 +11,8 @@ function generateRandomNumber() {
 
     // Create a new paragraph element
     var paragraph = document.createElement('p');
-    paragraph.innerHTML = 'Random Number: ' + randomNumber;
+    paragraph.innerHTML = 'Random Generated Number: ' + randomNumber;
 
-    // Append the paragraph to the numberDisplay div
     numberDisplay.appendChild(paragraph);
    
 }
